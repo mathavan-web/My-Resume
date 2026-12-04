@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathavan M – Resume</title>
+<style>
+  :root { --ink:#222; --grey:#6b6b6b; --line:#9a9a9a; --rule:#555; --section-gap:19px; --link:#1f4e8c; --link-hover:#0f3566; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#e9e9e9; font-family:"Lato","Helvetica Neue",Arial,sans-serif; color:var(--ink); }
+  .page { width:210mm; min-height:297mm; margin:12px auto; background:#fff; padding:12mm 14mm 10mm; font-size:9.5pt; line-height:1.42; }
+  header { border-bottom:1.5px solid var(--rule); padding-bottom:10px; margin-bottom:18px; }
+  h1 { margin:0 0 4px; font-size:31pt; line-height:1.1; letter-spacing:.5px; font-weight:800; }
+  h1 span { font-weight:800; }
+  .title { margin:0; color:var(--grey); font-size:8pt; letter-spacing:1.2px; text-transform:uppercase; }
+  .grid { display:grid; grid-template-columns:56mm 1fr; column-gap:8mm; }
+  h2 { margin:var(--section-gap) 0 9px; padding-bottom:4px; border-bottom:1px solid var(--line); font-size:10.5pt; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; }
+  aside h2:first-child, main h2:first-child { margin-top:0; }
+  a { color:var(--ink); }
+  /* Professional links: subtle blue with hover effect */
+  .link-row a, .gh a { color:var(--link); text-decoration:none; border-bottom:1px solid transparent; transition:color .15s, border-color .15s; }
+  .link-row a:hover, .link-row a:focus-visible, .gh a:hover, .gh a:focus-visible { color:var(--link-hover); border-bottom-color:currentColor; }
+  .contact svg.link-icon { width:19px; height:19px; }
+  p { margin:0 0 3px; }
+  .contact { display:flex; align-items:center; gap:8px; margin-bottom:6px; font-size:9.5pt; }
+  .contact svg { flex:none; width:15px; height:15px; }
+  aside { font-size:9.5pt; }
+  .muted { color:var(--grey); } .ital { font-style:italic; }
+  .skill-cat { font-weight:700; margin:8px 0 3px; }
+  /* Skill bar: edit --level (0%-100%) on each <i class="bar"> to change the filled portion. */
+  .skill { display:flex; align-items:center; gap:10px; margin:0 0 2px; }
+  .skill span { flex:0 0 36mm; }
+  .skill .bar { flex:1; height:4px; background:#d9d9d9; position:relative; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .skill .bar::after { content:""; position:absolute; inset:0 auto 0 0; width:var(--level,50%); background:#333; }
+  .role { font-weight:700; font-size:10.5pt; margin:0; text-transform:uppercase; }
+  .sub { color:var(--grey); font-style:italic; font-size:9.5pt; margin:1px 0 5px; }
+  .about { margin:0; line-height:1.55; }
+  ul { margin:8px 0 0; padding-left:16px; } li { margin-bottom:3px; }
+  .item { margin-top:11px; } .item:first-of-type { margin-top:0; }
+  .item h3 { margin:0; font-size:10.5pt; }
+  .gh { margin-top:2px; } .gh b { font-weight:700; }
+  .placeholder { color:var(--grey); font-style:italic; }
+  @media (max-width:820px) {
+    .page { width:100%; min-height:0; margin:0; padding:20px 18px; }
+    .grid { grid-template-columns:1fr; }
+    main { order:-1; } aside { margin-top:var(--section-gap); }
+    h1 { font-size:26pt; }
+  }
+  @media print {
+    body { background:#fff; }
+    .page { width:210mm; min-height:0; margin:0; padding:8mm 13mm 6mm; --section-gap:15px; font-size:9.3pt; }
+    header { margin-bottom:14px; padding-bottom:8px; }
+    h2 { margin-bottom:7px; }
+    .skill { margin-bottom:1px; }
+    .item { margin-top:9px; }
+    .grid { grid-template-columns:56mm 1fr; } main { order:0; } aside { margin-top:0; }
+    h1 { font-size:31pt; }
+    @page { size:A4; margin:0; }
+  }
+</style>
+</head>
+<body>
+<!-- EDIT: all text below is plain HTML. To add a project/internship/certification, copy an existing block and edit it. -->
+<div class="page">
+  <header>
+    <h1>MATHAVAN <span>M</span></h1>
+    <p class="title">BCA Student &nbsp;|&nbsp; Aspiring Software Developer &nbsp;|&nbsp; Data Analyst &nbsp;|&nbsp; AI &amp; ML Enthusiast</p>
+  </header>
+
+  <div class="grid">
+    <aside>
+      <h2>Contact</h2>
+      <p class="contact"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#333"/><path d="M12 5.5a4.2 4.2 0 0 0-4.2 4.2c0 3 4.2 8.3 4.2 8.3s4.2-5.3 4.2-8.3A4.2 4.2 0 0 0 12 5.5z" fill="#fff"/><circle cx="12" cy="9.7" r="1.6" fill="#333"/></svg>Pallivasal, Munnar, Kerala, India</p>
+      <p class="contact"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#333"/><rect x="8.5" y="5.5" width="7" height="13" rx="1.3" fill="#fff"/><rect x="9.5" y="7" width="5" height="8.5" fill="#333"/></svg><a href="tel:+919342062832" style="text-decoration:none">+91 9342062832</a></p>
+      <p class="contact"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#333"/><rect x="6" y="8" width="12" height="8" fill="#fff"/><path d="M6 8l6 4.5L18 8" stroke="#333" stroke-width=".9" fill="none"/></svg><a href="mailto:mathavan.web@gmail.com" style="text-decoration:none">mathavan.web@gmail.com</a></p>
+
+      <h2>Education</h2>
+      <p><b>BCA HONOURS</b></p>
+      <p>Artificial Intelligence &amp; Machine Learning</p>
+      <p>Sanjo College, Mullakkanam</p>
+      <p class="muted">2024 – 2027<br>Expected Graduation: 2027</p>
+
+      <h2>Technical Skills</h2>
+      <p class="skill-cat">Programming Languages</p>
+      <p class="skill"><span>Python</span><i class="bar" style="--level:80%"></i></p>
+      <p class="skill"><span>Java</span><i class="bar" style="--level:60%"></i></p>
+      <p class="skill"><span>JavaScript</span><i class="bar" style="--level:80%"></i></p>
+      <p class="skill-cat">Web Development</p>
+      <p class="skill"><span>HTML</span><i class="bar" style="--level:80%"></i></p>
+      <p class="skill"><span>CSS</span><i class="bar" style="--level:80%"></i></p>
+      <p class="skill"><span>React.js</span><i class="bar" style="--level:60%"></i></p>
+      <p class="skill"><span>Node.js</span><i class="bar" style="--level:60%"></i></p>
+      <p class="skill"><span>Express.js</span><i class="bar" style="--level:60%"></i></p>
+      <p class="skill-cat">Database</p>
+      <p class="skill"><span>SQL</span><i class="bar" style="--level:80%"></i></p>
+      <p class="skill"><span>MongoDB</span><i class="bar" style="--level:60%"></i></p>
+      <p class="skill-cat">Data Analytics</p>
+      <p class="skill"><span>Microsoft Excel</span><i class="bar" style="--level:80%"></i></p>
+      <p class="skill"><span>Power BI</span><i class="bar" style="--level:60%"></i></p>
+      <p class="skill-cat">Development Tools</p>
+      <p>Visual Studio Code, Git, GitHub</p>
+
+      <h2>Languages</h2>
+      <p>Tamil (Native)</p>
+      <p>English</p>
+      <p>Malayalam</p>
+
+      <h2>Professional Links</h2>
+      <p class="contact link-row"><svg class="link-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#333"/><text x="12" y="15.5" font-family="Arial" font-weight="700" font-size="9" fill="#fff" text-anchor="middle">in</text></svg><a href="https://www.linkedin.com/in/mathavan-web/">linkedin.com/in/mathavan-web</a></p>
+      <p class="contact link-row"><svg class="link-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#333"/><text x="12" y="14.8" font-family="Arial" font-weight="700" font-size="7" fill="#fff" text-anchor="middle">&lt;/&gt;</text></svg><a href="https://github.com/mathavan-web">github.com/mathavan-web</a></p>
+    </aside>
+
+    <main>
+      <h2>About Me</h2>
+      <p class="about">Final-year BCA Honours student specializing in Artificial Intelligence and Machine Learning at Sanjo College. Skilled in web development and data analytics, with hands-on experience developing full-stack applications and analysing real-world datasets. Experienced in Python, JavaScript, React, Node.js, SQL and MongoDB through academic projects and internship experience. Focused on building practical applications and applying analytical techniques to solve real-world problems.</p>
+
+      <h2>Internship Experience</h2>
+      <p class="role">Data Analysis Intern</p>
+      <p class="sub" style="margin-bottom:1px">Infonix Solutions, Thodupuzha, Kerala</p>
+      <p class="sub">Duration: 09 April 2026 – 25 May 2026</p>
+      <p><b>Project: Social Media Sentiment &amp; Engagement Intelligence</b></p>
+      <ul>
+        <li>Analysed social media data to identify sentiment patterns and engagement trends.</li>
+        <li>Performed data cleaning, preprocessing and exploratory data analysis.</li>
+        <li>Used SQL to query and analyse structured datasets.</li>
+        <li>Applied data visualization techniques to communicate analytical findings.</li>
+        <li>Gained practical exposure to machine learning and data analytics workflows.</li>
+      </ul>
+      <p class="gh"><b>GitHub:</b> <a href="https://github.com/mathavan-web/Social-Media-Sentiment-Engagement-Intelligence">mathavan-web/Social-Media-Sentiment-Engagement-Intelligence</a></p>
+
+      <h2>Selected Projects</h2>
+      <div class="item">
+        <h3>TripMate – Travel Business Management System</h3>
+        <p class="sub">Ongoing Development &nbsp;|&nbsp; React.js, Node.js, Express.js, MongoDB</p>
+        <p>A full-stack web application designed to help local travel operators manage customers, enquiries, packages, bookings, trips and business activities through a centralized platform.</p>
+        <p class="gh"><b>GitHub:</b> <a href="https://github.com/mathavan-web/TripMate">mathavan-web/TripMate</a></p>
+      </div>
+      <div class="item">
+        <h3>Spotify Track Analytics</h3>
+        <p class="sub">Python &nbsp;|&nbsp; SQL &nbsp;|&nbsp; Data Analysis</p>
+        <p>Analysed approximately 899,000 Spotify track records using Python and SQL. Performed exploratory data analysis to examine track characteristics, identify patterns and extract meaningful insights from the dataset.</p>
+        <p class="gh"><b>GitHub:</b> <a href="https://github.com/mathavan-web/Spotify-Track-Analytics">mathavan-web/Spotify-Track-Analytics</a></p>
+      </div>
+      <div class="item">
+        <h3>Sales Analysis Dashboard</h3>
+        <p class="sub">Power BI &nbsp;|&nbsp; Data Analytics &nbsp;|&nbsp; Business Intelligence</p>
+        <p>Developed an interactive sales dashboard to analyse sales performance, monitor business trends and visualize key performance indicators. Presented sales insights through interactive charts and visualizations to support business performance evaluation.</p>
+        <p class="gh"><b>GitHub:</b> <a href="https://github.com/mathavan-web/Sales-analysis-dashboard">mathavan-web/Sales-analysis-dashboard</a></p>
+      </div>
+    </main>
+  </div>
+</div>
+</body>
+</html>
